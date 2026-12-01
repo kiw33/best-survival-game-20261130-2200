@@ -5,6 +5,12 @@
 // /output and writes /output/dossier.json, the summary the judge reads, with the
 // vendored make.fun library.
 //
+// What lands in /output: game/ (the whole playable tree, byte-identical),
+// screenshots/ (the cover shots, first by name), and dossier.json (the summary
+// buildDossier derives from those two). Nothing else is written, and no input
+// is read besides the files beside this one, so two runs over the same tree
+// produce a byte-identical dossier.json.
+//
 // Serve it locally with `node serve.ts`, then open http://localhost:8080.
 // Outside the grader's container, MAKEFUN_OUTPUT_DIR stands in for /output:
 //   mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts
@@ -40,6 +46,10 @@ try {
     join(out, 'dossier.json'),
     buildDossier(out, caps),
   );
+  // buildDossier returning means the summary is written; confirm it is really
+  // on disk before this program reports success, so a silent short write can
+  // never pass as a finished hand-in.
+  if (!existsSync(join(out, 'dossier.json'))) throw new Error('dossier.json was not written');
 } catch (err) {
   if (!(err instanceof DossierError)) throw err;
   // buildDossier stops at its first refusal; print every one, each path with the
