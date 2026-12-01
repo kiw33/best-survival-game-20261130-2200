@@ -1,8 +1,8 @@
 # Embervale: Last Light
 
-[![make.fun bounty](https://make.fun/bounty/best-survival-game-20261130-2200/badge.svg)](https://make.fun/bounty/best-survival-game-20261130-2200)
-[![entry](https://make.fun/bounty/best-survival-game-20261130-2200/entry.svg)](https://make.fun/bounty/best-survival-game-20261130-2200)
-[![repo](https://img.shields.io/badge/repo-kiw33%2Fbest-survival-game-20261130--2200-blue)](https://make.fun/bounty/best-survival-game-20261130-2200)
+[![make.fun · best-survival-game-20261130-2200](https://make.fun/badge/best-survival-game-20261130-2200.svg)](https://make.fun/bounty/best-survival-game-20261130-2200?utm_source=github&utm_medium=readme&utm_campaign=best-survival-game-20261130-2200)
+[![rank](https://make.fun/badge/best-survival-game-20261130-2200/kiw33/best-survival-game-20261130-2200/rank.svg)](https://make.fun/bounty/best-survival-game-20261130-2200/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-survival-game-20261130-2200)
+[![reward](https://make.fun/badge/best-survival-game-20261130-2200/kiw33/best-survival-game-20261130-2200/reward.svg)](https://make.fun/bounty/best-survival-game-20261130-2200?utm_source=github&utm_medium=readme&utm_campaign=best-survival-game-20261130-2200)
 
 An original top-down 2D survival game for the make.fun bounty
 [best-survival-game-20261130-2200](https://make.fun/bounty/best-survival-game-20261130-2200).
