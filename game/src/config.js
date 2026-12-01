@@ -1,0 +1,47 @@
+// Embervale: Last Light — tuning constants. One job: every number the game balances on.
+export const CONFIG = {
+  worldWidth: 2600,
+  worldHeight: 1900,
+  canvasWidth: 1280,
+  canvasHeight: 720,
+  // A full day lasts 150 seconds of play: 100 s of light, 50 s of night.
+  dayLengthSeconds: 150,
+  nightStart: 0.62, // fraction of the day when dusk falls
+  nightEnd: 0.98, // fraction when dawn breaks
+  daysToWin: 3,
+  playerSpeed: 205,
+  playerRadius: 18,
+  playerMaxHealth: 100,
+  playerMaxHunger: 100,
+  playerMaxWarmth: 100,
+  hungerDrainPerSecond: 0.55,
+  warmthDrainPerSecondNight: 2.4,
+  warmthDrainPerSecondDay: 0.25,
+  warmthNearFirePerSecond: 9,
+  fireLightRadius: 260,
+  fireFuelSeconds: 90,
+  wolfSpeed: 132,
+  wolfDamage: 9,
+  wolfHealth: 30,
+  wolfBiteCooldownSeconds: 1.1,
+  axeDamage: 12,
+  spearDamage: 26,
+  axeRange: 62,
+  spearRange: 78,
+  gatherHitsTree: 3,
+  gatherHitsRock: 4,
+  gatherHitsBush: 1,
+  woodPerTree: 3,
+  stonePerRock: 3,
+  berriesPerBush: 2,
+  meatPerWolf: 2,
+  // Crafting recipes: what each build costs from the inventory.
+  recipes: {
+    campfire: { wood: 5, stone: 3 },
+    torch: { wood: 2 },
+    spear: { wood: 2, stone: 2 },
+    stew: { berry: 3 },
+    roast: { meat: 1 },
+  },
+  counts: { trees: 46, rocks: 26, bushes: 22, flowers: 90, grass: 240 },
+};
